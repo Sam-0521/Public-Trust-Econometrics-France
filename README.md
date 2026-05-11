@@ -1,4 +1,4 @@
-Public Trust in the French Government
+#Public Trust in the French Government#
 (2001-2022): An Econometric Analysis
 Project Overview
 This project investigates the determinants of public trust in the French government
