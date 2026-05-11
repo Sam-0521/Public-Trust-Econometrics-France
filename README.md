@@ -52,14 +52,11 @@ The logistic regression revealed that trust is deeply structured by social posit
 ## Repository Structure
 - code/: Contains the complete R script for data cleaning, statistical testing, and visualization.
 - report/: The final research paper (in French) detailing the methodology and theoretical framework.
-- visuals/: PNG exports of the key graphs (Evolution of trust over time, Income effects).
 
 ## How to Run
-R
-- Required libraries
-library(tidyverse)
-library(questionr)
-library(lmtest)
-library(ggplot2)
-- Load the analysis script
-source("code/analyse.R")
+- Required libraries:
+  - library(tidyverse)
+  - library(questionr)
+  - library(lmtest)
+  - library(ggplot2)
+- Load the analysis script: source("code/analyse.R")
